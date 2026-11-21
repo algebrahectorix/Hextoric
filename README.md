@@ -1,5 +1,5 @@
 
-# Hi there, I'm Hextoric! 👋
+# Hi there, I'm Hectorix! 👋
 E-mail: algebrahextoric@gmail.com
 
 ### 💻 Aspiring Front-End Developer | 📚 Book Lover | ✍️ Creative Writer
